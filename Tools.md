@@ -1,0 +1,1 @@
+Atomar comes with a set of pre-built tools that are available in the `Tools` singleton. Many of these tools are used internally but we've made them easily accessible for modules to use.
