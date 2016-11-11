@@ -1,0 +1,1 @@
+Atomar uses a hooking mechanism that allows modules to easily interact with the system.
