@@ -1,3 +1,5 @@
+> NOTICE: this page is subject to change in the near future.
+
 JavaScript Functions
 ---
 
