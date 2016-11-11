@@ -1,9 +1,9 @@
 Lightboxes
 ----
 
-Lightboxes are a special kind of [Controller] that allow developers to easily display content in a modal window.
+Lightboxes are a special kind of [[Controller]] that allow developers to easily display content in a modal window.
 
-A lightbox is created by using the `data-lightbox` attribute in place of the `href` on an anchor element `<a/>`. See [Javascript] for details.
+A lightbox is created by using the `data-lightbox` attribute in place of the `href` on an anchor element `<a/>`. See [[Javascript]] for details.
 
 To actually build the lightbox you must create a controller that extends the `Lightbox` controller class, and create a view that extends the `_lightbox.html` template. For an example we will look at the user creation lightbox.
 
